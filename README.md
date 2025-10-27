@@ -1,203 +1,162 @@
-# DevSecOps-Roadmap
-Complete DevSecOps Roadmap 2025 — from Linux and networking fundamentals to advanced cloud security and automation. Covers CI/CD, Infrastructure as Code (IaC), container hardening, vulnerability scanning, and Zero Trust architecture.  Ideal for engineers aiming to integrate development, operations, and security into one unified pipeline.
+# DevSecOps-Roadmap  
 
+⚙️ DevSecOps Roadmap 2025  
+**Building secure pipelines — from Code to Cloud.**
 
+> “Security is not a phase — it’s the foundation.”
+
+---
+
+🧭 Overview
+This repository provides a **complete DevSecOps Roadmap (2025 edition)** — from **Linux and networking fundamentals** to **advanced cloud security and automation**.  
+It is built for engineers who want to unify **Development**, **Operations**, and **Security** into one automated and secure pipeline.
+
+---
 
 🧱 1️⃣ Foundations (Month 1–2)
+**Goal:** Master the base of systems, networking, and scripting.
 
-Goal: Understand how systems, networks, and CI/CD pipelines work.
+🔹 Topics
+- Linux Fundamentals (file system, permissions, cron, systemctl)
+- Networking: OSI Model, TCP/IP, DNS, HTTP/HTTPS, SSH
+- Git & GitHub (branching, PR workflow)
+- Python / Bash scripting (automation basics)
+- Containers & Virtualization: Docker, Vagrant
 
-🧠 Core Knowledge
+🔹 Tools
+`git`, `bash`, `python3`, `nmap`, `curl`, `wireshark`, `docker`
 
-Linux Fundamentals (Ubuntu / Kali / CentOS)
-
-File system hierarchy, permissions, systemctl, cron
-
-Networking: netstat, ss, iptables, nmap, tcpdump
-
-Git & GitHub (version control, branching strategies)
-
-Python / Bash scripting
-
-Automate small tasks (log scanning, file operations, network checks)
-
-Networking & Protocols
-
-OSI model, TCP/IP, DNS, HTTP/HTTPS, SSH, VPN, TLS/SSL
-
-Containers & Virtualization
-
-Docker basics (images, volumes, networks)
-
-VirtualBox / Vagrant / VMware
-
-
-📘 Tools:
-git, bash, python3, nmap, curl, wireshark, docker
+---
 
 ⚙️ 2️⃣ Automation & CI/CD (Month 3–4)
+**Goal:** Automate builds, tests, and deployments.
 
-Goal: Build automated delivery pipelines.
+🔹 Topics
+- CI/CD Concepts: Build → Test → Deploy  
+- Jenkins / GitHub Actions / GitLab CI  
+- Secrets Management (Vault, AWS Secrets Manager)
+- Automated testing: `pytest`, `bandit`
 
+🔹 Tools
+`jenkins`, `ansible`, `terraform`, `vault`, `pytest`, `github-actions`
 
-
-🔧 Learn:
-
-Jenkins / GitHub Actions / GitLab CI
-
-CI/CD concepts: build, test, deploy stages
-
-Secrets management: .env, HashiCorp Vault, AWS Secrets Manager
-
-Automated testing: pytest, security linters
-
-📘 Tools:
-jenkins, ansible, terraform, vault, aws-cli, pytest
+---
 
 🔒 3️⃣ Security Integration (Month 5–6)
+**Goal:** Shift security left — protect early, protect always.  
 
-Goal: Shift security left — embed protection in code & pipelines.
+🔹 Topics
+- **SAST (Static Testing):** Bandit, SonarQube, CodeQL  
+- **DAST (Dynamic Testing):** OWASP ZAP, Burp Suite  
+- **Dependency Scanning:** Trivy, Snyk, Grype  
+- **Secrets Detection:** Gitleaks, detect-secrets  
+- Security Gates in CI/CD pipelines  
 
+🔹 Tools
+`Bandit`, `Trivy`, `Snyk`, `OWASP ZAP`, `Gitleaks`
 
-
-🧩 Topics:
-
-Static Application Security Testing (SAST)
-
-Bandit, SonarQube, CodeQL
-
-Dynamic Application Security Testing (DAST)
-
-OWASP ZAP, Burp Suite
-
-Container & Dependency Scanning
-
-Trivy, Grype, Snyk
-
-Security in CI/CD pipelines
-
-Security gates in Jenkins / GitHub Actions
-
-Secrets Detection
-
-gitleaks, detect-secrets
-
-📘 Tools:
-Bandit, Trivy, Snyk, OWASP ZAP, gitleaks
+---
 
 ☁️ 4️⃣ Cloud Security & Infrastructure as Code (Month 7–9)
+**Goal:** Secure infrastructure at scale.  
 
-Goal: Secure infrastructure at scale.
+🔹 Topics
+- AWS / GCP / Azure (IAM, Networking, EC2, S3, VPC)  
+- Infrastructure as Code: Terraform, Ansible  
+- Cloud Security: IAM least privilege, CIS Benchmarks  
+- Kubernetes Security: RBAC, Network Policies  
 
-🏗️ Topics:
+🔹 Tools
+`terraform`, `ansible`, `aws-cli`, `kubectl`, `kube-bench`
 
-
-
-AWS / Azure / GCP basics (IAM, networking, EC2, S3, VPC)
-
-Infrastructure as Code (IaC)
-
-Terraform (modules, variables, state management)
-
-AWS CloudFormation basics
-
-Cloud Security
-
-CIS Benchmarks
-
-IAM least privilege
-
-GuardDuty / Security Hub / CloudTrail
-
-Kubernetes Security
-
-RBAC, Network Policies, Pod Security Standards
-
-📘 Tools:
-terraform, aws-cli, eksctl, kubectl, kube-bench
+---
 
 🧠 5️⃣ Advanced DevSecOps (Month 10–12)
+**Goal:** Integrate monitoring, compliance, and Zero Trust architecture.  
 
-Goal: Achieve full integration of automation, observability, and compliance.
+🔹 Topics
+- Monitoring & Logging: ELK Stack / Grafana / Prometheus  
+- Compliance Automation: CIS, NIST, ISO 27001  
+- Threat Modeling: STRIDE, MITRE ATT&CK  
+- Zero Trust & Policy-as-Code: OPA, Kyverno  
+- Red Team vs Blue Team Collaboration  
 
-🔍 Topics:
+🔹 Tools
+`Grafana`, `Prometheus`, `ELK`, `OPA`, `osquery`, `Caldera`
 
+---
 
+🧩 6️⃣ Mastery & Projects
+- Build your **own DevSecOps pipeline**:  
+  Jenkins + Terraform + AWS + Trivy + ZAP  
+- Contribute to **open-source DevSecOps tools**
+- Deploy to **AWS EKS or DigitalOcean Kubernetes**
+- Document everything in your **GitHub Wiki**
 
-Security Monitoring & Logging
-
-ELK Stack / Grafana / Prometheus / Loki
-
-Sysmon + OSQuery
-
-Compliance Automation
-
-CIS, NIST, ISO 27001 frameworks
-
-Threat Modeling
-
-STRIDE, MITRE ATT&CK
-
-Zero Trust Architecture
-
-Policy-as-Code (OPA / Kyverno)
-
-Advanced Red Team & Blue Team collaboration
-
-Caldera, Atomic Red Team
-
-📘 Tools:
-Grafana, Prometheus, ELK, Open Policy Agent, osquery
-
-🧬 6️⃣ Mastery & Personal Projects
-
-🧱 Build your own DevSecOps pipeline (Jenkins + Terraform + AWS + Trivy + ZAP)
-
-🧩 Contribute to open-source DevSecOps tools
-
-🧠 Document everything in your GitHub Wiki
-
-⚙️ Deploy your portfolio pipeline in the cloud (AWS EC2 or Kubernetes cluster)
+---
 
 🚀 Tech Stack Summary
-Category	Tools
-OS & Shell	Linux, Zsh, Bash
-Version Control	Git, GitHub
-CI/CD	Jenkins, GitHub Actions, GitLab CI
-IaC	Terraform, Ansible
-Cloud	AWS / GCP / Azure
-Security	Trivy, Snyk, Bandit, OWASP ZAP, Vault
-Monitoring	Prometheus, Grafana, ELK
-Containers	Docker, Kubernetes
-Compliance	OPA, CIS, NIST, ISO27001
-💡 Bonus: Recommended Learning Resources
+| Category | Tools |
+|-----------|--------|
+| OS & Shell | Linux, Zsh, Bash |
+| Version Control | Git, GitHub |
+| CI/CD | Jenkins, GitHub Actions, GitLab CI |
+| IaC | Terraform, Ansible |
+| Cloud | AWS / GCP / Azure |
+| Security | Trivy, Snyk, Bandit, OWASP ZAP, Vault |
+| Monitoring | Prometheus, Grafana, ELK |
+| Containers | Docker, Kubernetes |
+| Compliance | OPA, CIS, NIST, ISO27001 |
 
-📚 “The DevOps Handbook” – Gene Kim
+---
 
-🧠 “Infrastructure as Code” – Kief Morris
+💡 Recommended Resources
+- 📗 *The DevOps Handbook* — Gene Kim  
+- 📙 *Infrastructure as Code* — Kief Morris  
+- ⚔️ *OWASP Top 10*  
+- 🧩 *MITRE ATT&CK Framework*  
+- 🧱 GitHub Projects:
+  - [aquasecurity/trivy](https://github.com/aquasecurity/trivy)  
+  - [zricethezav/gitleaks](https://github.com/zricethezav/gitleaks)  
+  - [bridgecrewio/checkov](https://github.com/bridgecrewio/checkov)
 
-⚔️ OWASP Top 10
-
-🎯 MITRE ATT&CK Framework
-
-🧩 GitHub Repos:
-
-aquasecurity/trivy
-
-zricethezav/gitleaks
-
-bridgecrewio/checkov
+---
 
 🏁 Final Challenge
+> Build a complete, secure CI/CD pipeline that automatically:
+> - Scans code & dependencies  
+> - Builds a Docker image  
+> - Runs Trivy & Bandit  
+> - Deploys to AWS via Terraform  
+> - Monitors metrics in Grafana  
 
-Build a secure CI/CD pipeline that automatically:
+---
 
-Scans code & dependencies
+⚙️ Repository Info
+**Description:**  
+Complete **DevSecOps Roadmap 2025** — from Linux and networking fundamentals to advanced cloud security and automation.  
+Covers CI/CD, IaC, container hardening, vulnerability scanning, and Zero Trust architecture.  
+Ideal for engineers aiming to integrate **development**, **operations**, and **security** into one unified pipeline.
 
-Builds Docker image
+**Topics:**  
+`devsecops`, `devops`, `cybersecurity`, `cloud`, `aws`, `docker`, `kubernetes`, `terraform`, `ansible`, `ci-cd`, `automation`, `cloud-security`, `infrastructure-as-code`, `linux`, `jenkins`, `github-actions`
 
-Runs Trivy & Bandit
+---
 
-Deploys to AWS via Terraform
+🧠 Author
+**Created by:** [Leonidas Magnus Murphy](https://github.com/)  
+**Vision:** *Building bridges between code, cloud & defense.*  
+**Organization:** FurySec Lab ⚔️  
 
-Monitors logs in Grafana
+> “Discipline is power. Security is purpose.”
+
+---
+
+🖼️ Suggested Banner (for repo header)
+- Dark metallic background (#0d1117)  
+- Text: **“DEVSECOPS ROADMAP 2025”**  
+- Subtext: *Code ⚡ Cloud ⚡ Defense*  
+- Icon ideas: 🛡️ ⚙️ 🧠 ☁️
+
+---
+
